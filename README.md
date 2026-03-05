@@ -1,1 +1,2 @@
 # Kindeks
+cursor-git-check
