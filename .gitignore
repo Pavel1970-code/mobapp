@@ -8,3 +8,5 @@ functions/lib/
 .env.local
 .env.*.local
 .DS_Store
+ios/Kindeks.xcodeproj/
+ios/DerivedData/
